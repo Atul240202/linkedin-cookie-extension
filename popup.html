@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LinkedIn Cookie Extension</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>LinkedIn Extension</h1>
+      </div>
+
+      <div class="content">
+        <div class="status-section">
+          <h2>Status</h2>
+          <div id="status" class="status-indicator">
+            <span class="status-dot"></span>
+            <span class="status-text">Checking...</span>
+          </div>
+        </div>
+
+        <div class="login-section" id="loginSection" style="display: none">
+          <h2>Pair with Dashboard</h2>
+          <form id="loginForm" class="login-form">
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                required
+                placeholder="Enter your dashboard email"
+              />
+            </div>
+            <div class="form-group">
+              <label for="password">Password</label>
+              <input
+                type="password"
+                id="password"
+                required
+                placeholder="Enter your dashboard password"
+              />
+            </div>
+            <button type="submit" class="btn btn-primary">
+              Pair Extension
+            </button>
+          </form>
+        </div>
+
+        <div class="actions-section">
+          <h2>Actions</h2>
+          <button id="captureBtn" class="btn btn-primary" disabled>
+            Capture Tokens
+          </button>
+          <button id="clearBtn" class="btn btn-secondary">Clear Data</button>
+          <button id="loginBtn" class="btn btn-outline">
+            Pair with Dashboard
+          </button>
+        </div>
+
+        <div class="info-section">
+          <h2>Information</h2>
+          <div id="info" class="info-text">
+            <p><strong>To pair with your dashboard:</strong></p>
+            <ol>
+              <li>Click "Pair with Dashboard" above</li>
+              <li>Enter your dashboard email and password</li>
+              <li>Extension will validate and pair automatically</li>
+            </ol>
+            <p><strong>To capture LinkedIn tokens:</strong></p>
+            <ol>
+              <li>Navigate to any LinkedIn page</li>
+              <li>Click "Capture Tokens" above</li>
+              <li>Tokens will be sent to your backend</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
